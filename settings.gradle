@@ -1,0 +1,11 @@
+pluginManagement {
+    repositories { google { content { includeGroupByRegex 'com[.]android.*'; includeGroupByRegex 'androidx.*'; includeGroup 'com.google.testing.platform'; includeGroup 'com.google.android' } }; mavenCentral() }
+}
+dependencyResolutionManagement {
+    repositories {
+        google { content { includeGroupByRegex 'androidx.*'; includeGroupByRegex 'com[.]android.*'; includeGroup 'com.google.android.material'; includeGroup 'com.google.testing.platform' } }
+        mavenCentral()
+    }
+}
+rootProject.name = 'HomeCoffee'
+include ':app'
